@@ -1,0 +1,243 @@
+/* ─────────────────────────────────────────────────────────────
+   Atomic Primitive Tokens (Wanted Design System)
+   Figma Collection: Atomic / Mode 1
+   이 파일은 직접 사용 금지. semantic.css에서만 참조할 것.
+───────────────────────────────────────────────────────────── */
+:root {
+  /* Common */
+  --primitive-common-0: #000000;
+  --primitive-common-100: #ffffff;
+
+  /* Neutral */
+  --primitive-neutral-0: var(--primitive-common-0);
+  --primitive-neutral-5: #0f0f0f;
+  --primitive-neutral-10: #171717;
+  --primitive-neutral-15: #1c1c1c;
+  --primitive-neutral-20: #2a2a2a;
+  --primitive-neutral-22: #303030;
+  --primitive-neutral-30: #474747;
+  --primitive-neutral-40: #5c5c5c;
+  --primitive-neutral-50: #737373;
+  --primitive-neutral-60: #8a8a8a;
+  --primitive-neutral-70: #9b9b9b;
+  --primitive-neutral-80: #b0b0b0;
+  --primitive-neutral-90: #c4c4c4;
+  --primitive-neutral-95: #dcdcdc;
+  --primitive-neutral-99: #f7f7f7;
+  --primitive-neutral-100: var(--primitive-common-100);
+
+  /* Cool Neutral */
+  --primitive-cool-neutral-0: var(--primitive-common-0);
+  --primitive-cool-neutral-5: #0f0f10;
+  --primitive-cool-neutral-7: #141415;
+  --primitive-cool-neutral-10: #171719;
+  --primitive-cool-neutral-15: #1b1c1e;
+  --primitive-cool-neutral-17: #212225;
+  --primitive-cool-neutral-20: #292a2d;
+  --primitive-cool-neutral-22: #2e2f33;
+  --primitive-cool-neutral-23: #333438;
+  --primitive-cool-neutral-25: #37383c;
+  --primitive-cool-neutral-30: #46474c;
+  --primitive-cool-neutral-40: #5a5c63;
+  --primitive-cool-neutral-50: #70737c;
+  --primitive-cool-neutral-60: #878a93;
+  --primitive-cool-neutral-70: #989ba2;
+  --primitive-cool-neutral-80: #aeb0b6;
+  --primitive-cool-neutral-90: #c2c4c8;
+  --primitive-cool-neutral-95: #dbdcdf;
+  --primitive-cool-neutral-96: #e1e2e4;
+  --primitive-cool-neutral-97: #eaebec;
+  --primitive-cool-neutral-98: #f4f4f5;
+  --primitive-cool-neutral-99: #f7f7f8;
+  --primitive-cool-neutral-100: var(--primitive-common-100);
+
+  /* Red Orange */
+  --primitive-red-orange-0: var(--primitive-common-0);
+  --primitive-red-orange-10: #290f00;
+  --primitive-red-orange-20: #592100;
+  --primitive-red-orange-30: #913500;
+  --primitive-red-orange-40: #c94a00;
+  --primitive-red-orange-48: #f55a00;
+  --primitive-red-orange-50: #ff5e00;
+  --primitive-red-orange-60: #ff7b2e;
+  --primitive-red-orange-70: #ff9b61;
+  --primitive-red-orange-80: #ffbd96;
+  --primitive-red-orange-90: #fed9c4;
+  --primitive-red-orange-95: #feeee5;
+  --primitive-red-orange-99: #fffaf7;
+  --primitive-red-orange-100: var(--primitive-common-100);
+
+  /* Red */
+  --primitive-red-0: var(--primitive-common-0);
+  --primitive-red-10: #3b0101;
+  --primitive-red-20: #730303;
+  --primitive-red-30: #b00c0c;
+  --primitive-red-40: #e52222;
+  --primitive-red-50: #ff4242;
+  --primitive-red-60: #ff6363;
+  --primitive-red-70: #ff8c8c;
+  --primitive-red-80: #ffb5b5;
+  --primitive-red-90: #fed5d5;
+  --primitive-red-95: #feecec;
+  --primitive-red-99: #fffafa;
+  --primitive-red-100: var(--primitive-common-100);
+
+  /* Orange */
+  --primitive-orange-0: var(--primitive-common-0);
+  --primitive-orange-10: #361e00;
+  --primitive-orange-20: #663a00;
+  --primitive-orange-30: #9c5800;
+  --primitive-orange-39: #d17600;
+  --primitive-orange-40: #d47800;
+  --primitive-orange-50: #ff9200;
+  --primitive-orange-60: #ffa938;
+  --primitive-orange-70: #ffc06e;
+  --primitive-orange-80: #ffd49c;
+  --primitive-orange-90: #fee6c6;
+  --primitive-orange-95: #fef4e6;
+  --primitive-orange-99: #fffcf7;
+  --primitive-orange-100: var(--primitive-common-100);
+
+  /* Lime */
+  --primitive-lime-0: var(--primitive-common-0);
+  --primitive-lime-10: #112900;
+  --primitive-lime-20: #225200;
+  --primitive-lime-30: #347d00;
+  --primitive-lime-37: #429e00;
+  --primitive-lime-40: #48ad00;
+  --primitive-lime-50: #58cf04;
+  --primitive-lime-60: #6be016;
+  --primitive-lime-70: #88f03e;
+  --primitive-lime-80: #aef779;
+  --primitive-lime-90: #ccfca9;
+  --primitive-lime-95: #e6ffd4;
+  --primitive-lime-99: #f8fff2;
+  --primitive-lime-100: var(--primitive-common-100);
+
+  /* Green */
+  --primitive-green-0: var(--primitive-common-0);
+  --primitive-green-10: #00240c;
+  --primitive-green-20: #004517;
+  --primitive-green-30: #006e25;
+  --primitive-green-40: #009632;
+  --primitive-green-50: #00bf40;
+  --primitive-green-60: #1ed45a;
+  --primitive-green-70: #49e57d;
+  --primitive-green-80: #7df5a5;
+  --primitive-green-90: #acfcc7;
+  --primitive-green-95: #d9ffe6;
+  --primitive-green-99: #f2fff6;
+  --primitive-green-100: var(--primitive-common-100);
+
+  /* Cyan */
+  --primitive-cyan-0: var(--primitive-common-0);
+  --primitive-cyan-10: #00252b;
+  --primitive-cyan-20: #004854;
+  --primitive-cyan-30: #006f82;
+  --primitive-cyan-40: #0098b2;
+  --primitive-cyan-50: #00bdde;
+  --primitive-cyan-60: #28d0ed;
+  --primitive-cyan-70: #57dff7;
+  --primitive-cyan-80: #8aedff;
+  --primitive-cyan-90: #b5f4ff;
+  --primitive-cyan-95: #defaff;
+  --primitive-cyan-99: #f7feff;
+  --primitive-cyan-100: var(--primitive-common-100);
+
+  /* Light Blue */
+  --primitive-light-blue-0: var(--primitive-common-0);
+  --primitive-light-blue-10: #002130;
+  --primitive-light-blue-20: #004261;
+  --primitive-light-blue-30: #006796;
+  --primitive-light-blue-40: #008dcf;
+  --primitive-light-blue-50: #00aeff;
+  --primitive-light-blue-60: #3dc2ff;
+  --primitive-light-blue-70: #70d2ff;
+  --primitive-light-blue-80: #a1e1ff;
+  --primitive-light-blue-90: #c4ecfe;
+  --primitive-light-blue-95: #e5f6fe;
+  --primitive-light-blue-99: #f7fdff;
+  --primitive-light-blue-100: var(--primitive-common-100);
+
+  /* Blue */
+  --primitive-blue-0: var(--primitive-common-0);
+  --primitive-blue-10: #001536;
+  --primitive-blue-20: #002966;
+  --primitive-blue-30: #003e9c;
+  --primitive-blue-40: #0054d1;
+  --primitive-blue-45: #005eeb;
+  --primitive-blue-50: #0066ff;
+  --primitive-blue-55: #1a75ff;
+  --primitive-blue-60: #3385ff;
+  --primitive-blue-65: #4f95ff;
+  --primitive-blue-70: #69a5ff;
+  --primitive-blue-80: #9ec5ff;
+  --primitive-blue-90: #c9defe;
+  --primitive-blue-95: #eaf2fe;
+  --primitive-blue-99: #f7fbff;
+  --primitive-blue-100: var(--primitive-common-100);
+
+  /* Violet */
+  --primitive-violet-0: var(--primitive-common-0);
+  --primitive-violet-10: #11024d;
+  --primitive-violet-20: #23098f;
+  --primitive-violet-30: #3a16c9;
+  --primitive-violet-40: #4f29e5;
+  --primitive-violet-45: #5b37ed;
+  --primitive-violet-50: #6541f2;
+  --primitive-violet-60: #7d5ef7;
+  --primitive-violet-70: #9e86fc;
+  --primitive-violet-80: #c0b0ff;
+  --primitive-violet-90: #dbd3fe;
+  --primitive-violet-95: #f0ecfe;
+  --primitive-violet-99: #fbfaff;
+  --primitive-violet-100: var(--primitive-common-100);
+
+  /* Purple */
+  --primitive-purple-0: var(--primitive-common-0);
+  --primitive-purple-10: #290247;
+  --primitive-purple-20: #580a7d;
+  --primitive-purple-30: #861cb8;
+  --primitive-purple-40: #ad36e3;
+  --primitive-purple-50: #cb59ff;
+  --primitive-purple-60: #d478ff;
+  --primitive-purple-70: #de96ff;
+  --primitive-purple-80: #e9baff;
+  --primitive-purple-90: #f2d6ff;
+  --primitive-purple-95: #f9edff;
+  --primitive-purple-99: #fefbff;
+  --primitive-purple-100: var(--primitive-common-100);
+
+  /* Pink */
+  --primitive-pink-0: var(--primitive-common-0);
+  --primitive-pink-10: #3d0133;
+  --primitive-pink-20: #730560;
+  --primitive-pink-30: #a81690;
+  --primitive-pink-40: #d331b8;
+  --primitive-pink-46: #e846cd;
+  --primitive-pink-50: #f553da;
+  --primitive-pink-60: #fa73e3;
+  --primitive-pink-70: #ff94ed;
+  --primitive-pink-80: #ffb8f3;
+  --primitive-pink-90: #fed3f7;
+  --primitive-pink-95: #feecfb;
+  --primitive-pink-99: #fffafe;
+  --primitive-pink-100: var(--primitive-common-100);
+
+  /* Opacity (0–1 unitless, for use in rgba or opacity property) */
+  --primitive-opacity-0: 0;
+  --primitive-opacity-5: 0.05;
+  --primitive-opacity-8: 0.08;
+  --primitive-opacity-12: 0.12;
+  --primitive-opacity-16: 0.16;
+  --primitive-opacity-22: 0.22;
+  --primitive-opacity-28: 0.28;
+  --primitive-opacity-35: 0.35;
+  --primitive-opacity-43: 0.43;
+  --primitive-opacity-52: 0.52;
+  --primitive-opacity-61: 0.61;
+  --primitive-opacity-74: 0.74;
+  --primitive-opacity-88: 0.88;
+  --primitive-opacity-97: 0.97;
+  --primitive-opacity-100: 1;
+}

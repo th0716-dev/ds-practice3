@@ -1,0 +1,222 @@
+/* ─────────────────────────────────────────────────────────────
+   Semantic Tokens (Wanted Design System)
+   Figma Collection: Theme / Light & Dark
+   primitive.css를 반드시 먼저 로드해야 함.
+   Light: :root (default)  |  Dark: prefers-color-scheme + data-color-scheme="dark"
+───────────────────────────────────────────────────────────── */
+
+/* ── Light Theme (Default) ────────────────────────────────── */
+:root,
+[data-color-scheme="light"] {
+  /* Primary */
+  --color-primary-normal: var(--primitive-blue-50);       /* #0066ff */
+  --color-primary-strong: var(--primitive-blue-45);       /* #005eeb */
+  --color-primary-heavy: var(--primitive-blue-40);        /* #0054d1 */
+
+  /* Label */
+  --color-label-normal: var(--primitive-cool-neutral-10);  /* #171719 */
+  --color-label-strong: var(--primitive-common-0);         /* #000000 */
+  --color-label-neutral: #2e2f33e0;
+  --color-label-alt: #37383c9c;
+  --color-label-assistive: #37383c47;
+  --color-label-disable: #37383c29;
+
+  /* Background */
+  --color-bg-normal: var(--primitive-common-100);          /* #ffffff */
+  --color-bg-normal-alt: var(--primitive-cool-neutral-99); /* #f7f7f8 */
+  --color-bg-elevated: var(--primitive-common-100);        /* #ffffff */
+  --color-bg-elevated-alt: var(--primitive-cool-neutral-99);
+
+  /* Interaction */
+  --color-interaction-inactive: var(--primitive-cool-neutral-70); /* #989ba2 */
+  --color-interaction-disable: var(--primitive-cool-neutral-98);  /* #f4f4f5 */
+
+  /* Line – Normal (semi-transparent) */
+  --color-line-normal: #70737c38;
+  --color-line-neutral: #70737c29;
+  --color-line-alt: #70737c14;
+  --color-line-strong: #70737c85;
+
+  /* Line – Solid */
+  --color-line-solid-normal: var(--primitive-cool-neutral-96);    /* #e1e2e4 */
+  --color-line-solid-neutral: var(--primitive-cool-neutral-97);   /* #eaebec */
+  --color-line-solid-alt: var(--primitive-cool-neutral-98);       /* #f4f4f5 */
+  --color-line-solid-strong: var(--primitive-cool-neutral-80);    /* #aeb0b6 */
+
+  /* Fill */
+  --color-fill-normal: #70737c14;
+  --color-fill-strong: #70737c29;
+  --color-fill-alt: #70737c0d;
+
+  /* Status */
+  --color-status-positive: var(--primitive-green-50);    /* #00bf40 */
+  --color-status-cautionary: var(--primitive-orange-50); /* #ff9200 */
+  --color-status-negative: var(--primitive-red-50);      /* #ff4242 */
+
+  /* Static */
+  --color-static-white: var(--primitive-common-100);
+  --color-static-black: var(--primitive-common-0);
+
+  /* Accent – Background */
+  --color-accent-bg-lime: var(--primitive-lime-50);
+  --color-accent-bg-cyan: var(--primitive-cyan-50);
+  --color-accent-bg-light-blue: var(--primitive-light-blue-50);
+  --color-accent-bg-violet: var(--primitive-violet-50);
+  --color-accent-bg-purple: var(--primitive-purple-50);
+  --color-accent-bg-pink: var(--primitive-pink-50);
+  --color-accent-bg-red-orange: var(--primitive-red-orange-50);
+
+  /* Accent – Foreground */
+  --color-accent-fg-red: var(--primitive-red-40);
+  --color-accent-fg-red-orange: var(--primitive-red-orange-48);
+  --color-accent-fg-orange: var(--primitive-orange-39);
+  --color-accent-fg-lime: var(--primitive-lime-37);
+  --color-accent-fg-green: var(--primitive-green-40);
+  --color-accent-fg-cyan: var(--primitive-cyan-40);
+  --color-accent-fg-light-blue: var(--primitive-light-blue-40);
+  --color-accent-fg-blue: var(--primitive-blue-45);
+  --color-accent-fg-violet: var(--primitive-violet-45);
+  --color-accent-fg-purple: var(--primitive-purple-40);
+  --color-accent-fg-pink: var(--primitive-pink-46);
+
+  /* Material */
+  --color-material-dimmer: #17171985;
+
+  /* Inverse */
+  --color-inverse-primary: var(--primitive-blue-60);
+  --color-inverse-bg: var(--primitive-cool-neutral-15);
+  --color-inverse-label: var(--primitive-cool-neutral-99);
+}
+
+/* ── Dark Theme ───────────────────────────────────────────── */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-color-scheme="light"]) {
+    --color-primary-normal: var(--primitive-blue-60);
+    --color-primary-strong: var(--primitive-blue-55);
+    --color-primary-heavy: var(--primitive-blue-50);
+
+    --color-label-normal: var(--primitive-cool-neutral-99);
+    --color-label-strong: var(--primitive-common-100);
+    --color-label-neutral: #c2c4c8e0;
+    --color-label-alt: #aeb0b69c;
+    --color-label-assistive: #aeb0b647;
+    --color-label-disable: #989ba229;
+
+    --color-bg-normal: var(--primitive-cool-neutral-15);
+    --color-bg-normal-alt: var(--primitive-cool-neutral-5);
+    --color-bg-elevated: var(--primitive-cool-neutral-17);
+    --color-bg-elevated-alt: var(--primitive-cool-neutral-7);
+
+    --color-interaction-inactive: var(--primitive-cool-neutral-40);
+    --color-interaction-disable: var(--primitive-cool-neutral-22);
+
+    --color-line-normal: #70737c52;
+    --color-line-neutral: #70737c47;
+    --color-line-alt: #70737c38;
+    --color-line-strong: #c2c4c885;
+
+    --color-line-solid-normal: var(--primitive-cool-neutral-25);
+    --color-line-solid-neutral: var(--primitive-cool-neutral-23);
+    --color-line-solid-alt: var(--primitive-cool-neutral-22);
+    --color-line-solid-strong: var(--primitive-cool-neutral-50);
+
+    --color-fill-normal: #70737c38;
+    --color-fill-strong: #70737c47;
+    --color-fill-alt: #70737c1f;
+
+    --color-status-positive: var(--primitive-green-60);
+    --color-status-cautionary: var(--primitive-orange-60);
+    --color-status-negative: var(--primitive-red-60);
+
+    --color-accent-bg-lime: var(--primitive-lime-60);
+    --color-accent-bg-cyan: var(--primitive-cyan-60);
+    --color-accent-bg-light-blue: var(--primitive-light-blue-60);
+    --color-accent-bg-violet: var(--primitive-violet-60);
+    --color-accent-bg-purple: var(--primitive-purple-60);
+    --color-accent-bg-pink: var(--primitive-pink-60);
+    --color-accent-bg-red-orange: var(--primitive-red-orange-60);
+
+    --color-accent-fg-red: var(--primitive-red-60);
+    --color-accent-fg-red-orange: var(--primitive-red-orange-60);
+    --color-accent-fg-orange: var(--primitive-orange-50);
+    --color-accent-fg-lime: var(--primitive-lime-50);
+    --color-accent-fg-green: var(--primitive-green-60);
+    --color-accent-fg-cyan: var(--primitive-cyan-50);
+    --color-accent-fg-light-blue: var(--primitive-light-blue-50);
+    --color-accent-fg-blue: var(--primitive-blue-65);
+    --color-accent-fg-violet: var(--primitive-violet-70);
+    --color-accent-fg-purple: var(--primitive-purple-60);
+    --color-accent-fg-pink: var(--primitive-pink-60);
+
+    --color-material-dimmer: #171719bd;
+
+    --color-inverse-primary: var(--primitive-blue-50);
+    --color-inverse-bg: var(--primitive-common-100);
+    --color-inverse-label: var(--primitive-cool-neutral-10);
+  }
+}
+
+[data-color-scheme="dark"] {
+  --color-primary-normal: var(--primitive-blue-60);
+  --color-primary-strong: var(--primitive-blue-55);
+  --color-primary-heavy: var(--primitive-blue-50);
+
+  --color-label-normal: var(--primitive-cool-neutral-99);
+  --color-label-strong: var(--primitive-common-100);
+  --color-label-neutral: #c2c4c8e0;
+  --color-label-alt: #aeb0b69c;
+  --color-label-assistive: #aeb0b647;
+  --color-label-disable: #989ba229;
+
+  --color-bg-normal: var(--primitive-cool-neutral-15);
+  --color-bg-normal-alt: var(--primitive-cool-neutral-5);
+  --color-bg-elevated: var(--primitive-cool-neutral-17);
+  --color-bg-elevated-alt: var(--primitive-cool-neutral-7);
+
+  --color-interaction-inactive: var(--primitive-cool-neutral-40);
+  --color-interaction-disable: var(--primitive-cool-neutral-22);
+
+  --color-line-normal: #70737c52;
+  --color-line-neutral: #70737c47;
+  --color-line-alt: #70737c38;
+  --color-line-strong: #c2c4c885;
+
+  --color-line-solid-normal: var(--primitive-cool-neutral-25);
+  --color-line-solid-neutral: var(--primitive-cool-neutral-23);
+  --color-line-solid-alt: var(--primitive-cool-neutral-22);
+  --color-line-solid-strong: var(--primitive-cool-neutral-50);
+
+  --color-fill-normal: #70737c38;
+  --color-fill-strong: #70737c47;
+  --color-fill-alt: #70737c1f;
+
+  --color-status-positive: var(--primitive-green-60);
+  --color-status-cautionary: var(--primitive-orange-60);
+  --color-status-negative: var(--primitive-red-60);
+
+  --color-accent-bg-lime: var(--primitive-lime-60);
+  --color-accent-bg-cyan: var(--primitive-cyan-60);
+  --color-accent-bg-light-blue: var(--primitive-light-blue-60);
+  --color-accent-bg-violet: var(--primitive-violet-60);
+  --color-accent-bg-purple: var(--primitive-purple-60);
+  --color-accent-bg-pink: var(--primitive-pink-60);
+  --color-accent-bg-red-orange: var(--primitive-red-orange-60);
+
+  --color-accent-fg-red: var(--primitive-red-60);
+  --color-accent-fg-red-orange: var(--primitive-red-orange-60);
+  --color-accent-fg-orange: var(--primitive-orange-50);
+  --color-accent-fg-lime: var(--primitive-lime-50);
+  --color-accent-fg-green: var(--primitive-green-60);
+  --color-accent-fg-cyan: var(--primitive-cyan-50);
+  --color-accent-fg-light-blue: var(--primitive-light-blue-50);
+  --color-accent-fg-blue: var(--primitive-blue-65);
+  --color-accent-fg-violet: var(--primitive-violet-70);
+  --color-accent-fg-purple: var(--primitive-purple-60);
+  --color-accent-fg-pink: var(--primitive-pink-60);
+
+  --color-material-dimmer: #171719bd;
+
+  --color-inverse-primary: var(--primitive-blue-50);
+  --color-inverse-bg: var(--primitive-common-100);
+  --color-inverse-label: var(--primitive-cool-neutral-10);
+}

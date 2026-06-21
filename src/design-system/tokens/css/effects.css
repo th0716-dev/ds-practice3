@@ -1,0 +1,30 @@
+/* ─────────────────────────────────────────────────────────────
+   Effects Tokens (Wanted Design System)
+   Figma Collection: Effects / Style
+   Figma DROP_SHADOW → CSS box-shadow (x y blur spread color)
+───────────────────────────────────────────────────────────── */
+:root {
+  /* Shadow/Normal: 가장 subtle한 기본 그림자 */
+  --shadow-normal:
+    0 0 1px 0 rgba(0, 0, 0, 0.08),
+    0 0 1px 0 rgba(0, 0, 0, 0.08),
+    0 1px 2px 0 rgba(0, 0, 0, 0.12);
+
+  /* Shadow/Emphasize: 카드, 드롭다운 등 강조 요소 */
+  --shadow-emphasize:
+    0 0 1px 0 rgba(0, 0, 0, 0.08),
+    0 1px 4px 0 rgba(0, 0, 0, 0.08),
+    0 2px 8px 0 rgba(0, 0, 0, 0.12);
+
+  /* Shadow/Strong: 플로팅 버튼, 툴팁 등 */
+  --shadow-strong:
+    0 0 4px 0 rgba(0, 0, 0, 0.08),
+    0 4px 8px 0 rgba(0, 0, 0, 0.08),
+    0 6px 12px 0 rgba(0, 0, 0, 0.12);
+
+  /* Shadow/Heavy: 모달, 팝오버 등 최상단 레이어 */
+  --shadow-heavy:
+    0 0 8px 0 rgba(0, 0, 0, 0.08),
+    0 8px 16px 0 rgba(0, 0, 0, 0.08),
+    0 16px 20px 0 rgba(0, 0, 0, 0.12);
+}

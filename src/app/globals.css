@@ -1,26 +1,50 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+/* ── Design Token Layers ─────────────────────────────────── */
+@import "../design-system/tokens/css/primitive.css";
+@import "../design-system/tokens/css/semantic.css";
+@import "../design-system/tokens/css/typography.css";
+@import "../design-system/tokens/css/effects.css";
+@import "../design-system/tokens/css/component-tokens.css";
 
+/* ── Tailwind v4 Theme Registration ─────────────────────── */
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  /* Semantic color shortcuts for Tailwind utility classes */
+  --color-primary:    var(--color-primary-normal);
+  --color-label:      var(--color-label-normal);
+  --color-bg:         var(--color-bg-normal);
+  --color-positive:   var(--color-status-positive);
+  --color-cautionary: var(--color-status-cautionary);
+  --color-negative:   var(--color-status-negative);
+  --color-dimmer:     var(--color-material-dimmer);
+
+  --font-sans: var(--font-family-base);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+/* ── Base ────────────────────────────────────────────────── */
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-bg-normal);
+  color: var(--color-label-normal);
+  font-family: var(--font-family-base);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* ── Modal <dialog> base ─────────────────────────────────── */
+dialog.modal-dialog {
+  border: none;
+  padding: 0;
+  background: transparent;
+  max-width: 100vw;
+  max-height: 100dvh;
+}
+
+dialog.modal-dialog::backdrop {
+  background-color: var(--color-material-dimmer);
 }

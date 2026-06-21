@@ -1,0 +1,99 @@
+/* ─────────────────────────────────────────────────────────────
+   Component Tokens (Wanted Design System)
+   Figma Collections: Component (Mobile/Desktop) + Modal (Small/Medium/Large/XLarge)
+   플랫폼 토큰은 미디어 쿼리로 Mobile → Desktop 전환.
+───────────────────────────────────────────────────────────── */
+
+/* ── Viewport Reference ───────────────────────────────────── */
+:root {
+  --viewport-lg: 1100px;
+  --viewport-xl: 1440px;
+}
+
+/* ── Platform Tokens – Mobile (Default) ──────────────────── */
+:root {
+  --platform: 'Mobile';
+  --space-gap-normal: 16px;       /* Value/Space/Gap/Normal */
+  --padding-card-tiny: 4px;       /* Value/Padding/Card/Tiny */
+  --margin-platform: 20px;        /* Value/Margin/Platform */
+}
+
+/* Desktop override at viewport-lg breakpoint */
+@media (min-width: 1100px) {
+  :root {
+    --platform: 'Desktop';
+    --space-gap-normal: 20px;
+    --padding-card-tiny: 6px;
+    --margin-platform: 20px;
+  }
+}
+
+/* ── Modal Tokens ─────────────────────────────────────────── */
+:root {
+  /* Small */
+  --modal-sm-radius: 12px;
+  --modal-sm-nav-vertical: 16px;
+  --modal-sm-nav-horizontal: 16px;
+  --modal-sm-nav-text: 4px;
+  --modal-sm-nav-tab: 12px;
+  --modal-sm-action-horizontal: 16px;
+  --modal-sm-action-vertical: 16px;
+  --modal-sm-action-content-bottom: 4px;
+  --modal-sm-content-gap: 20px;
+  --modal-sm-width: 360px;
+  --modal-sm-width-max: 1060px;
+  --modal-sm-width-min: 320px;
+  --modal-sm-height-max: 760px;
+
+  /* Medium */
+  --modal-md-radius: 12px;
+  --modal-md-nav-vertical: 20px;
+  --modal-md-nav-horizontal: 16px;
+  --modal-md-nav-text: 4px;
+  --modal-md-nav-tab: 12px;
+  --modal-md-action-horizontal: 20px;
+  --modal-md-action-vertical: 20px;
+  --modal-md-action-content-bottom: 4px;
+  --modal-md-content-gap: 20px;
+  --modal-md-width: 400px;
+  --modal-md-width-max: 1060px;
+  --modal-md-width-min: 320px;
+  --modal-md-height-max: 760px;
+
+  /* Large */
+  --modal-lg-radius: 20px;
+  --modal-lg-nav-vertical: 20px;
+  --modal-lg-nav-horizontal: 20px;
+  --modal-lg-nav-text: 4px;
+  --modal-lg-nav-tab: 12px;
+  --modal-lg-action-horizontal: 24px;
+  --modal-lg-action-vertical: 24px;
+  --modal-lg-action-content-bottom: 0px;
+  --modal-lg-content-gap: 24px;
+  --modal-lg-width: 480px;
+  --modal-lg-width-max: 1060px;
+  --modal-lg-width-min: 320px;
+  --modal-lg-height-max: 760px;
+
+  /* XLarge */
+  --modal-xl-radius: 20px;
+  --modal-xl-nav-vertical: 24px;
+  --modal-xl-nav-horizontal: 28px;
+  --modal-xl-nav-text: 4px;
+  --modal-xl-nav-tab: 20px;
+  --modal-xl-action-horizontal: 32px;
+  --modal-xl-action-vertical: 24px;
+  --modal-xl-action-content-bottom: 0px;
+  --modal-xl-content-gap: 32px;
+  --modal-xl-width: 560px;
+  --modal-xl-width-max: 1060px;
+  --modal-xl-width-min: 320px;
+  --modal-xl-height-max: 760px;
+
+  /* Grid */
+  --grid-mobile-columns: 2;
+  --grid-tablet-columns: 3;
+  --grid-desktop-columns: 12;
+  --grid-gutter: 20px;
+  --grid-margin: 20px;
+}
